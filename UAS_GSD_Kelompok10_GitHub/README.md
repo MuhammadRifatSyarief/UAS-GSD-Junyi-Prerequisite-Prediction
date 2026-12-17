@@ -25,7 +25,7 @@ Selisih AP kontrol belum signifikan pada uji-t berpasangan eksploratif (p = 0,12
 2. Saat diminta pilih kedua berkas di data/raw, yaitu edges.csv dan nodes_wiki.csv. Notebook memverifikasi checksum. Gunakan file asli tanpa ekspor ulang dari Excel.
 3. Simpan ZIP keluaran. Aktifkan SIMPAN_DRIVE sebelum mulai bila ingin menyimpan checkpoint lintas sesi.
 
-Eksperimen yang dilaporkan dijalankan pada CPU Linux lokal. Versi paket dan konfigurasi ada di manifest.json dalam ZIP hasil. Perbedaan lingkungan dapat memengaruhi pelatihan. Untuk memeriksa arsip dari direktori utama setelah memasang dependensi, jalankan
+Versi paket dan konfigurasi ada di manifest.json dalam ZIP hasil. Perbedaan lingkungan dapat memengaruhi pelatihan. Untuk memeriksa arsip dari direktori utama setelah memasang dependensi, jalankan
 
 ```bash
 python -m pip install -r requirements.txt
