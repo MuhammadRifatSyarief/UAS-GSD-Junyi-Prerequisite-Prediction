@@ -1,0 +1,19 @@
+﻿model,condition_id,n,AP_val,SD_val,delta_val,menang,layak,alasan,terpilih
+B2,Tanpa Wikipedia,6,0.8700481592934893,0.03824759177523814,0.0,0,False,acuan,False
+B2,Wikipedia penuh,6,0.879656891728425,0.02233841411361493,0.009608732434935633,2,False,menang kurang dari 4 seed,False
+B2,Pasangan nol,6,0.8872700506532393,0.02118891471447059,0.01722189135974987,2,False,diagnostik,False
+B2,Mask artikel,6,0.8973012695954523,0.021891017808400158,0.02725311030196285,4,False,diagnostik,False
+B2,Cosine artikel,6,0.8954089689675794,0.01931792116160028,0.025360809674090174,3,False,"menang kurang dari 4 seed, belum melampaui kedua kontrol pasangan",False
+B2,Nama–artikel simetris,6,0.8979281701172234,0.019569306216571308,0.02788001082373398,3,False,menang kurang dari 4 seed,False
+B2,Nama–artikel berarah,6,0.8930163947511636,0.023583413699726663,0.022968235457674218,3,False,"menang kurang dari 4 seed, belum melampaui kedua kontrol pasangan",False
+B2,Nama–artikel diacak,6,0.8927625762835918,0.01680331720140088,0.022714416990102366,4,False,diagnostik,False
+B2,Wikipedia PCA32,6,0.8823863756823656,0.02800643587381898,0.01233821638887613,4,True,lolos,True
+G2,Tanpa Wikipedia,6,0.8939695666138224,0.03329510836871988,0.0,0,False,acuan,True
+G2,Wikipedia penuh,6,0.8846124542467942,0.03913820438968243,-0.009357112367028112,5,False,"selisih AP terlalu kecil, SD melebihi batas",False
+G2,Pasangan nol,6,0.8854612096966731,0.02934817497146425,-0.008508356917149443,1,False,diagnostik,False
+G2,Mask artikel,6,0.884000868124887,0.0342021949068104,-0.009968698488935557,0,False,diagnostik,False
+G2,Cosine artikel,6,0.8856705937630199,0.033200141545262046,-0.008298972850802463,1,False,"selisih AP terlalu kecil, menang kurang dari 4 seed",False
+G2,Nama–artikel simetris,6,0.8935153566577329,0.03048362485727607,-0.0004542099560896166,3,False,"selisih AP terlalu kecil, menang kurang dari 4 seed",False
+G2,Nama–artikel berarah,6,0.8766662719345545,0.02936792667487576,-0.017303294679268093,2,False,"selisih AP terlalu kecil, menang kurang dari 4 seed, belum melampaui kedua kontrol pasangan",False
+G2,Nama–artikel diacak,6,0.890401434871802,0.0373290535593057,-0.0035681317420202716,3,False,diagnostik,False
+G2,Wikipedia PCA32,6,0.8884885118034337,0.03145747807341221,-0.005481054810388779,3,False,"selisih AP terlalu kecil, menang kurang dari 4 seed",False
